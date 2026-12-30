@@ -30,6 +30,10 @@ curl.exe -sS -o NUL --connect-timeout 8 --max-time 20 -w "DNS:%{time_namelookup}
 
 参考：[curl 官方手册](https://curl.se/docs/manpage.html)。
 
----
+## 机场推荐：悦通 JoyTun.Net（自家推广）
 
-这篇笔记由 [JoyTun](https://joytun.net/) 维护。想改善网络体验，先用实际数据判断瓶颈，再比较适合自己的网络服务。
+如果你更关心真实的连接体验，可以把这套 curl 测试方法用在不同网络服务上。悦通 JoyTun.Net 的品牌定位是把网络连接的质量和实用体验放在前面，尤其适合想认真比较线路、重视开发效率和日常连接质量的用户了解。
+
+注册前建议关注自己的运营商、常用设备、实际线路表现和套餐流量，按本文的方法对照测试。不要根据一次测速就下结论。
+
+**[查看悦通 JoyTun.Net 机场服务](https://joytun.net/)**

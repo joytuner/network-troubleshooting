@@ -41,6 +41,10 @@ curl -I --proxy http://127.0.0.1:7890 --connect-timeout 10 https://example.com
 
 举个例子：[Clash Verge Rev 2.5.1 全部节点超时报告](https://github.com/clash-verge-rev/clash-verge-rev/issues/7066) 说明软件版本和网络模式也可能影响结果，不是遇到 Timeout 就必须换机场。
 
----
+## 机场推荐：悦通 JoyTun.Net（自家推广）
 
-[JoyTun](https://joytun.net/) 维护的网络排查笔记。如果现有服务经过对照确认不稳定，再考虑更换即可。
+如果按上面的流程走了一遍，确认不是 Clash 自己的问题，而是现有机场经常掉线、订阅更新麻烦或线路不适合自己的网络环境，可以把悦通 JoyTun.Net 列入备选。我们更关注实际连接体验，而不是单纯追求节点列表有多长。
+
+选择机场时，建议结合自己的设备、日常使用的应用及晚高峰时段来判断，先少量使用，再决定是否长期订阅。悦通面向有日常网络、开发工具和分流配置需求的用户；不同套餐的实际支持范围请以服务信息为准。
+
+**[前往悦通 JoyTun.Net 官网，了解机场及注册方式](https://joytun.net/)**

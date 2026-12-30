@@ -15,4 +15,4 @@ description: "从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接
 
 本专题是实用技术文档，示例可独立使用。不需要注册或提供个人信息。
 
-[仓库源码](https://github.com/joytuner/network-troubleshooting) · [维护者 JoyTun](https://joytun.net/)
+[仓库源码](https://github.com/joytuner/network-troubleshooting) · [维护者 悦通 JoyTun.Net](https://joytun.net/)
