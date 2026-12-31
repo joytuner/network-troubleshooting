@@ -10,6 +10,10 @@ description: "从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接
 
 ## 最新文章
 
+- [网页能打开，大文件上传却卡死？排查路径 MTU](articles/path-mtu-small-packets-work.html) — 用禁止分片的 IPv4 ping 和小包对照，定位大包路径问题。（技术）
+- [HTTPS 提示证书已过期或尚未生效？先核对系统时间](articles/https-certificate-date-clock.html) — 通过本机时间、证书验证信息和对照设备区分时钟与服务端问题。（技术）
+- [科学上网不稳定：先换路由器、宽带，还是换机场？](articles/wifi-or-proxy-network-choice.html) — 用同一目标、不同接入和代理路径的对照测试判断该花钱在哪一环。（分享推荐）
+
 - [机场晚高峰卡顿、掉线怎么排查？用延迟和丢包找原因](articles/evening-network-latency-packet-loss.html) — 通过固定节点、时段、设备与路径对照，区分本地网络、线路容量和目标站点异常。
 - [ERR_CONNECTION_RESET 和 ERR_CONNECTION_TIMED_OUT 有什么区别？](articles/err-connection-reset-vs-timeout.html) — 从浏览器报错、TCP 连接、TLS 握手到实际 HTTP 响应，逐层判断网络故障。
 
