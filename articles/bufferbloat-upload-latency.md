@@ -30,4 +30,4 @@ ping 192.0.2.10
 ## 参考与延伸
 
 - [官方文档或技术标准](https://www.rfc-editor.org/rfc/rfc7567)
-- [浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证](https://joytuner.github.io/network-troubleshooting/articles/http-proxy-407-auth.html)
+- [浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证](https://docs.joytun.net/network-troubleshooting/articles/http-proxy-407-auth.html)

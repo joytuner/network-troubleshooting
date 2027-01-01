@@ -27,4 +27,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://www.rfc-editor.org/rfc/rfc3550)
-- [一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat](https://joytuner.github.io/network-troubleshooting/articles/bufferbloat-upload-latency.html)
+- [一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat](https://docs.joytun.net/network-troubleshooting/articles/bufferbloat-upload-latency.html)

@@ -1,7 +1,7 @@
 title: "网络排错笔记"
 description: "从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接异常的原因。"
 lang: zh-CN
-url: https://joytuner.github.io
+url: https://docs.joytun.net
 baseurl: /network-troubleshooting
 theme: jekyll-theme-cayman
 show_downloads: false

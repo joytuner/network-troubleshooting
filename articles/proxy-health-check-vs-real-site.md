@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [技术文档、官方说明](https://wiki.metacubex.one/en/config/proxy-groups/url-test/)
-- [机场晚高峰卡顿、掉线怎么排查？用延迟和丢包找原因](https://joytuner.github.io/network-troubleshooting/articles/evening-network-latency-packet-loss.html)
+- [机场晚高峰卡顿、掉线怎么排查？用延迟和丢包找原因](https://docs.joytun.net/network-troubleshooting/articles/evening-network-latency-packet-loss.html)

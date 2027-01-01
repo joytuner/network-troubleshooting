@@ -31,4 +31,4 @@ curl -v --connect-timeout 8 --proxy http://127.0.0.1:8080 https://example.com/
 ## 参考与延伸
 
 - [官方文档或技术标准](https://curl.se/docs/manpage.html)
-- [视频会议、远程办公选网络服务：稳定比测速峰值更重要](https://joytuner.github.io/network-troubleshooting/articles/network-plan-for-video-calls.html)
+- [视频会议、远程办公选网络服务：稳定比测速峰值更重要](https://docs.joytun.net/network-troubleshooting/articles/network-plan-for-video-calls.html)
