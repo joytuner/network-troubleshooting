@@ -3,6 +3,7 @@ layout: default
 title: "网页能打开，大文件上传却卡死？排查路径 MTU"
 description: "用禁止分片的 IPv4 ping 和小包对照，定位大包路径问题。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 网页能打开，大文件上传却卡死？排查路径 MTU

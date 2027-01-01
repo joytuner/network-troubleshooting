@@ -3,6 +3,7 @@ layout: default
 title: "一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat"
 description: "对比空闲和上传时延迟，定位队列积压与 Wi-Fi 干扰。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat

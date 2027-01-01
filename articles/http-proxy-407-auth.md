@@ -3,6 +3,7 @@ layout: default
 title: "浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证"
 description: "通过响应头、代理配置和本机测试分清代理认证与目标服务器登录。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证

@@ -3,6 +3,7 @@ layout: default
 title: "ERR_CONNECTION_RESET 和 ERR_CONNECTION_TIMED_OUT 有什么区别？"
 description: "从浏览器报错、TCP 连接、TLS 握手到实际 HTTP 响应，逐层判断网络故障。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # ERR_CONNECTION_RESET 和 ERR_CONNECTION_TIMED_OUT 有什么区别？

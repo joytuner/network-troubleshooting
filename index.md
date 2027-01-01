@@ -2,6 +2,7 @@
 layout: default
 title: "网络排错笔记"
 description: "从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接异常的原因。"
+last_modified_at: 2027-01-01
 ---
 
 # 网络排错笔记
@@ -9,6 +10,8 @@ description: "从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接
 从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接异常的原因。
 
 ## 最新文章
+
+- [机场节点测速显示很快，实际网页却慢？测试地址并不等于日常网站](articles/proxy-health-check-vs-real-site.html) — 区分客户端健康检查的测试目标和真实应用连接表现。（经验与推荐）
 
 - [一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat](articles/bufferbloat-upload-latency.html) — 对比空闲和上传时延迟，定位队列积压与 Wi-Fi 干扰。（技术）
 - [浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证](articles/http-proxy-407-auth.html) — 通过响应头、代理配置和本机测试分清代理认证与目标服务器登录。（技术）

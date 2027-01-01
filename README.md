@@ -4,6 +4,8 @@
 
 ## 最新文章
 
+- [机场节点测速显示很快，实际网页却慢？测试地址并不等于日常网站](articles/proxy-health-check-vs-real-site.md) — 区分客户端健康检查的测试目标和真实应用连接表现。（经验与推荐）
+
 - [一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat](articles/bufferbloat-upload-latency.md) — 对比空闲和上传时延迟，定位队列积压与 Wi-Fi 干扰。（技术）
 - [浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证](articles/http-proxy-407-auth.md) — 通过响应头、代理配置和本机测试分清代理认证与目标服务器登录。（技术）
 - [视频会议、远程办公选网络服务：稳定比测速峰值更重要](articles/network-plan-for-video-calls.md) — 以真实会议、文件同步与长连接测试作为比较依据。（分享推荐）

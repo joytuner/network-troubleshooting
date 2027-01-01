@@ -3,6 +3,7 @@ layout: default
 title: "curl 测网速：DNS、TCP、TLS、TTFB 到底哪一步慢？"
 description: "用 curl 拆分 DNS、TCP、TLS、TTFB 和总耗时，定位网络慢的阶段。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # curl 测网速：DNS、TCP、TLS、TTFB 到底哪一步慢？

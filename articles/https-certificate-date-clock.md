@@ -3,6 +3,7 @@ layout: default
 title: "HTTPS 提示证书已过期或尚未生效？先核对系统时间"
 description: "通过本机时间、证书验证信息和对照设备区分时钟与服务端问题。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # HTTPS 提示证书已过期或尚未生效？先核对系统时间
