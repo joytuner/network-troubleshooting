@@ -10,6 +10,10 @@ description: "从 DNS、TCP、TLS 到 Clash 与网络质量，逐步找出连接
 
 ## 最新文章
 
+- [一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat](articles/bufferbloat-upload-latency.html) — 对比空闲和上传时延迟，定位队列积压与 Wi-Fi 干扰。（技术）
+- [浏览器出现 HTTP 407 Proxy Authentication Required：怎样检查代理认证](articles/http-proxy-407-auth.html) — 通过响应头、代理配置和本机测试分清代理认证与目标服务器登录。（技术）
+- [视频会议、远程办公选网络服务：稳定比测速峰值更重要](articles/network-plan-for-video-calls.html) — 以真实会议、文件同步与长连接测试作为比较依据。（分享推荐）
+
 - [网页能打开，大文件上传却卡死？排查路径 MTU](articles/path-mtu-small-packets-work.html) — 用禁止分片的 IPv4 ping 和小包对照，定位大包路径问题。（技术）
 - [HTTPS 提示证书已过期或尚未生效？先核对系统时间](articles/https-certificate-date-clock.html) — 通过本机时间、证书验证信息和对照设备区分时钟与服务端问题。（技术）
 - [科学上网不稳定：先换路由器、宽带，还是换机场？](articles/wifi-or-proxy-network-choice.html) — 用同一目标、不同接入和代理路径的对照测试判断该花钱在哪一环。（分享推荐）
