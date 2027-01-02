@@ -4,6 +4,12 @@
 
 ## 最新文章
 
+- [MTR 中间一跳丢包 90%，为什么最终网站正常？](articles/mtr-intermediate-hop-packet-loss.md) — 比较最终目标和中间路由节点的响应，避免误判 ICMP 限速为线路丢包。（技术）
+- [curl (28) Operation timed out：连接超时和总耗时超时怎么区分？](articles/curl-28-operation-timed-out.md) — 检查 connect-timeout 与 max-time、HTTP 状态以及 TCP/TLS 耗时。（技术）
+- [机场线路怎么比较？平均延迟不够，看看 P95 与失败率](articles/network-latency-p95-average-choice.md) — 从少量真实任务的延迟分布与失败记录选择个人网络方案。（分享推荐）
+- [科学上网看视频总缓冲？分清启动慢、画质下降和中途卡住](articles/proxy-video-buffering-throughput-time.md) — 利用正常合法视频应用自身指标对照信号、码率和连接稳定性。（经验与推荐）
+- [Wi-Fi 显示 1200 Mbps，机场网页却很慢？链路速率不是实际网速](articles/network-wifi-router-link-speed-vs-internet.md) — 解释设备到路由器的协商速率与端到端有效吞吐的不同。（经验与推荐）
+
 - [机场节点测速显示很快，实际网页却慢？测试地址并不等于日常网站](articles/proxy-health-check-vs-real-site.md) — 区分客户端健康检查的测试目标和真实应用连接表现。（经验与推荐）
 
 - [一上传文件，全家网络都卡？用负载前后的 Ping 检查 Bufferbloat](articles/bufferbloat-upload-latency.md) — 对比空闲和上传时延迟，定位队列积压与 Wi-Fi 干扰。（技术）
